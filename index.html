@@ -1,0 +1,183 @@
+
+<!-- https://gsap.com/community/forums/topic/33311-using-gsap-scrolltrigger-for-horizontal-scroll/ (Main page layout Did not copied just take as reference of my page layout and coded my self) -->
+
+<!--
+Notes:
+While building this project, I used ChatGPT and Google Gemini for guidance, 
+clarifying concepts, and help with debugging/corrections. 
+All code is hand-written by me.
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pratik Raval - Portfolio</title>
+    <!-- link for css -->
+  <link rel="stylesheet" href="style.css" />
+    <!-- link for Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&family=Poppins:wght@700&display=swap" rel="stylesheet">
+  <!-- Google symbol -->
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo-container">
+      <img src="img/LOGO.png" alt="Pratik Raval Logo" class="logo" />
+    </div>
+    <nav>
+      <a href="#first" class="nav-link">Home</a>
+      <a href="#panel2" class="nav-link">Projects</a>
+      <a href="#about" class="nav-link">About Me</a>
+      <a href="#contact" class="nav-link">Contact Me</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="firstContainer" id="first">
+      <h1 class="heroStroke">THIS IS PRATIK</h1>
+      <p class="bio">
+        Welcome to my portfolio — a curated collection of design projects that reflect my passion for visual storytelling.
+        From editorial design and branding to packaging, illustration, and poster design, each piece showcases a thoughtful approach to form, function, and creativity.
+        Explore the work and discover how I bring ideas to life through compelling visuals and purposeful design.
+      </p>
+      <p class="scroll-indicator">
+        Scroll Down<br>
+        <i class="material-icons">keyboard_arrow_down</i>
+      </p>
+    </section>
+
+
+
+
+
+   <section class="container" id="horizontal">
+  <section class="panel" id="panel2">
+    <h1>BRANDING</h1>
+    <figure><img src="img/project1.jpg" alt=""></figure>
+    <div class="decorative-parallax">
+      <p class="parallax-text-bg">Restaurant Menu</p>
+      <p class="parallax-text-fg">01</p>
+    </div>
+     <a href="project1/project1_index.html" class="explore-btn">Explore →</a>
+  </section>
+
+  <section class="panel" id="panel3">
+    <h1>Packaging</h1>
+    <figure><img src="img/project2.jpg" alt=""></figure>
+    <div class="decorative-parallax">
+      <p class="parallax-text-bg">Pasta Box</p>
+      <p class="parallax-text-fg">02</p>
+    </div>
+     <a href="project2/project2_index.html" class="explore-btn">Explore →</a>
+  </section>
+
+  <section class="panel" id="panel4">
+    <h1>illustration</h1>
+    <figure><img src="img/project3.jpg" alt=""></figure>
+    <div class="decorative-parallax">
+      <p class="parallax-text-bg">Technical illustration</p>
+      <p class="parallax-text-fg">03</p>
+    </div>
+     <a href="project3/project3_index.html" class="explore-btn">Explore →</a>
+  </section>
+
+  <section class="panel" id="panel5">
+    <h1>Editorial Layout</h1>
+    <figure><img src="img/project4.jpg" alt=""></figure>
+    <div class="decorative-parallax">
+      <p class="parallax-text-bg">Magazine</p>
+      <p class="parallax-text-fg">04</p>
+    </div>
+     <a href="project4/project4_index.html" class="explore-btn">Explore →</a>
+  </section>
+
+  <section class="panel" id="panel6">
+    <h1>Poster Design</h1>
+    <figure><img src="img/project5.jpg" alt=""></figure>
+    <div class="decorative-parallax">
+      <p class="parallax-text-bg">Movie Poster</p>
+      <p class="parallax-text-fg">05</p>
+    </div>
+     <a href="project5/project5_index.html" class="explore-btn">Explore →</a>
+  </section>
+
+  <section class="panel" id="panel7">
+    <h1>Typeface</h1>
+    <figure><img src="img/project6.jpg" alt=""></figure>
+    <div class="decorative-parallax">
+      <p class="parallax-text-bg">Custom Typeface</p>
+      <p class="parallax-text-fg">06</p>
+    </div>
+     <a href="project6/project6_index.html" class="explore-btn">Explore →</a>
+  </section>
+</section>
+
+
+
+
+    <section class="aboutContainer" id="about">
+      <div class="about-bg"></div>
+      <h2 class="about-heading">ABOUT ME</h2>
+      <p class="about-text">
+        I'm a graphic designer who sees visual communication as a mix of rhythm, clarity, and intention.
+        I love building systems — whether I'm sketching layouts by hand or designing bold typographic compositions on screen.
+        My work draws from India's visual logic, the precision of grid-based design, and the excitement of modern digital aesthetics.
+        I believe design should not only look sharp — it should feel sharp.
+        My goal is to create meaningful, expressive visuals that connect with people and leave a lasting impression.
+        Whether it's branding, editorial layouts, or experimental print work, I'm always pushing for work that's functional, expressive, and built to speak.
+      </p>
+    </section>
+
+
+    <!-- https://gsap.com/community/forums/topic/42921-horizontal-infinite-text-loop-without-empty-spaces/ learnd from this  -->
+
+
+
+<section class="contactContainer" id="contact">
+
+    <section class="scrolling-text-container">
+      <p class="scrolling-text-item">LET'S WORK TOGETHER • DESIGN WITH PURPOSE • AVAILABLE FOR FREELANCE • <img src="img/insta.png" alt="Instagram Logo" class="instagram-logo" /> @pratik_raa</p>
+      <p class="scrolling-text-item">LET'S WORK TOGETHER • DESIGN WITH PURPOSE • AVAILABLE FOR FREELANCE • <img src="img/insta.png" alt="Instagram Logo" class="instagram-logo" /> @pratik_raa</p>
+    </section>
+
+
+  <h2 class="contact-heading">Contact Me</h2>
+  <form class="contactForm" id="contactForm">
+    <label for="name">Your Name</label>
+    <input type="text" id="name" name="name" placeholder="Your Name" required />
+    
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" placeholder="Your Email Address" required />
+    
+    <label for="phone">Your Telephone</label>
+    <input
+      type="tel" id="phone" name="phone" placeholder="10-digit Phone Number" pattern="[0-9]{10}" required title="Please enter exactly 10 digits with no spaces or dashes." />
+    
+    <label for="message">Your Message</label>
+    <textarea id="message" name="message" placeholder="Type Your Message Here.." required></textarea>
+    
+    <button type="submit" class="submitBtn">Submit</button>
+  </form>
+</section>
+
+  </main>
+
+   <p class="copyright-text">
+    Copyright © 2025 Pratik Raval. All Rights Reserved.
+  </p>
+  
+ <!-- GSAP Core -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <!-- GSAP Animation PlugIns -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"></script>
+  <!-- link for js  -->
+  <script src="main.js"></script>
+
+</body>
+</html>
