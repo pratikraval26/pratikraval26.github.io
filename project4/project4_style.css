@@ -1,0 +1,338 @@
+/* ========== Base Styles ========== */
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden;
+  font-family: 'Open Sans', sans-serif;
+  scroll-behavior: smooth;
+  color: white;
+  background-color: #000000;
+}
+
+/* ========== Navigation Bar ========== */
+header.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #000000;
+  padding: 10px 20px;
+  position: fixed;
+  width: 100%;
+  z-index: 1000;
+  box-sizing: border-box;
+  transform: translateY(-100%);
+}
+.back-btn {
+  color: white;
+  text-decoration: none;
+  font-size: 1.5em;
+  padding: 0 10px;
+  display: flex;
+  align-items: center;
+  transition: color 0.3s ease;
+}
+.back-btn:hover { color: #77ff00; }
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-grow: 1;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+/* Keep NAVBAR logo size independent */
+header.navbar .logo { height: 100px; width: auto; }
+
+header.navbar nav {
+  display: flex;
+  gap: 15px;
+  flex-wrap: nowrap;
+  min-width: 0;
+}
+.nav-link {
+  color: white;
+  text-decoration: none;
+  font-size: 1em;
+  white-space: nowrap;
+  font-family: 'Open Sans', sans-serif;
+  text-transform: uppercase;
+  transition: color 0.3s ease;
+}
+.nav-link:hover { color: #77ff00; }
+.nav-link.selected { color: #77ff00; }
+
+/*  Hero */
+.hero-section {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding-top: 0;
+  box-sizing: border-box;
+  position: relative;
+  overflow: hidden;
+  color: white;
+}
+.hero-section::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1;
+}
+.hero-section::after {
+  content: '';
+  position: absolute;
+  top: -10px; left: -10px; right: -10px; bottom: -10px;
+  background-image: url(img/0.jpg);
+  background-size: cover;
+  background-position: center;
+  filter: blur(5px);
+  z-index: 0;
+}
+.project-title, .project-subtitle { z-index: 2; position: relative; }
+.project-title {
+  font-family: 'Poppins', sans-serif;
+  font-size: 5em;
+  text-transform: uppercase;
+  margin: 0;
+  opacity: 0;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+}
+.project-subtitle {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 1em;
+  margin-top: 10px;
+  opacity: 0;
+}
+
+.scroll-indicator {
+  position: absolute;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: 'Poppins', sans-serif;
+  color: #77ff00;
+  font-size: 1.2rem;
+  text-align: center;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.scroll-indicator .material-icons {
+  font-size: 2.5rem;
+  display: block;
+  margin-top: 5px;
+}
+
+/*  Overview  */
+.overview {
+  padding: 80px 5%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr; 
+  gap: 150px;
+  row-gap: 40px;
+  align-items: start;
+}
+.heading {
+  font-family: 'Poppins', sans-serif;
+  font-size: 2.5em;
+  color: #77ff00;
+  margin: 40px 0 10px;
+}
+/* Align both columns on same top line */
+.overview .left .heading:first-of-type { margin-top: 0; }
+.overview .right { align-self: start; padding-top: 0; }
+
+.left .para {
+  font-size: 1.2em;
+  line-height: 1.6;
+  margin: 0 0 40px;
+  max-width: 60ch; 
+}
+
+/* Right column: TOOLS row, caption, wide logo, caption  */
+.logo-figure {
+  display: flex;
+  flex-direction: column; 
+  gap: 16px;
+  margin: 0;
+  width: 100%;
+}
+
+/* Row with 3 tool thumbnails */
+.logo-figure .logo-row {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+/* Thumbnails */
+.logo-figure .thumb {
+  width: 80px;
+  max-width: 80px;
+  aspect-ratio: 1 / 1;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+}
+
+/* Caption under the tools row */
+.logo-figure .caption--tools {
+  margin: 0;
+  text-align: left; 
+  font-family: 'Poppins', sans-serif;
+  font-size: 1em;
+  text-transform: uppercase;
+  color: #77ff00;
+  align-self: flex-start;
+  width: 100%;
+}
+
+/* Wide logo below */
+.logo-figure .wide {
+  width: 100%;
+  max-width: 100%;
+  border-radius: 10px;
+}
+
+
+/* Bottom caption under wide logo */
+.logo-figure .caption {
+  text-align: left; 
+  font-family: 'Poppins', sans-serif;
+  font-size: 1em;
+  text-transform: uppercase;
+  color: #77ff00;
+  align-self: flex-start;
+  width: 100%;
+}
+
+/*  Project Visuals (centered + even spacing)  */
+#visuals {
+  padding: 0;
+  max-width: 1200px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+.project-visuals {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 48px;
+  padding: 0 5%;
+}
+.project-visuals > * {
+  margin: 0 auto;
+  width: 100%;
+  max-width: 1200px; 
+}
+/* The mockup-row now accommodates two larger images */
+#visuals .mockup-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 32px; 
+  margin: 0 auto;
+  width: 100%;
+  max-width: 1060px; 
+  box-sizing: border-box;
+}
+#visuals .project-mockup { display: block; }
+/* Increased size for the portrait images */
+#visuals .portrait-mockup {
+  width: 500px;
+  max-width: 500px;
+  flex: 0 0 500px;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+/* Horizontal mockups take the full width */
+#visuals .horizontal-mockup {
+  display: block;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+/* Visible gap between horizontals */
+#visuals .horizontal-mockup + .horizontal-mockup { margin-top: 16px; }
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  header.navbar {
+    max-height: none;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  .logo-container { flex-grow: 0; position: static; transform: none; }
+  header.navbar .logo { height: 60px; }
+  header.navbar nav {
+    width: 100%;
+    justify-content: space-around;
+    margin-top: 10px;
+    gap: 10px;
+  }
+  .nav-link { font-size: 0.9em; }
+  .project-title { font-size: 3em; }
+  .project-subtitle { font-size: 1.2em; }
+  .overview { grid-template-columns: 1fr; gap: 40px; }
+
+  .logo-figure { gap: 12px; }
+  .logo-figure .logo-row { gap: 10px; }
+  .logo-figure .thumb { width: 60px; height: 60px; }
+
+  #visuals .mockup-row {
+    max-width: 600px; /* Fits two 280px images with gap */
+    gap: 20px;
+  }
+  #visuals .portrait-mockup {
+    width: 280px;
+    max-width: 280px;
+    flex: 0 0 280px;
+  }
+  #visuals .horizontal-mockup {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  header.navbar { flex-direction: column; }
+  .logo-container { width: 100%; justify-content: center; }
+  header.navbar .logo { height: 60px; }
+  .hero-section { min-height: calc(100svh - 60px); }
+  .hero-section::after { top: 0; right: 0; bottom: 0; left: 0; }
+  .back-btn { position: absolute; top: 10px; left: 10px; }
+  header.navbar nav { flex-wrap: wrap; justify-content: center; }
+  .project-title { font-size: 2em; }
+  .project-subtitle { font-size: 1em; }
+
+  .logo-figure { gap: 12px; }
+  .logo-figure .logo-row {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .logo-figure .thumb {
+    width: 50px;
+    height: 50px;
+  }
+
+  /* Visuals stack centered */
+  #visuals .mockup-row {
+    flex-direction: column;
+    max-width: 340px;
+    gap: 16px;
+  }
+  #visuals .portrait-mockup {
+    width: 100%;
+    max-width: 340px;
+    flex: 0 0 auto;
+  }
+}

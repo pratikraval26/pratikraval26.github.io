@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pratik Raval - Branding</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&family=Poppins:wght@700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="project3_style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <a href="../index.html" class="back-btn" aria-label="Back to Home" title="Back to Home">&lt;</a>
+
+    <div class="logo-container">
+      <img src="img/LOGO.png" alt="Pratik Raval Logo" class="logo" loading="lazy" decoding="async" />
+    </div>
+
+    <nav aria-label="Primary">
+      <a href="../project1/project1_index.html" class="nav-link">Branding</a>
+      <a href="../project2/project2_index.html" class="nav-link">Packaging</a>
+      <a href="project3_index.html" class="nav-link selected">Illus.</a>
+      <a href="../project4/project4_index.html" class="nav-link">Edit.</a>
+      <a href="../project5/project5_index.html" class="nav-link">Poster</a>
+      <a href="../project6/project6_index.html" class="nav-link">Type</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero-section" aria-labelledby="project-title">
+      <h1 id="project-title" class="project-title">Technical Drawing with Ad</h1>
+      <p class="project-subtitle">
+        A precision-crafted vector rendering that merges technical accuracy with high-impact visual.</p>
+        <p class="scroll-indicator">
+
+          Scroll Down<br>
+
+        <i class="material-icons">keyboard_arrow_down</i>
+
+      </p>
+    </section>
+
+    <!-- Project Overview -->
+    <section class="overview" id="overview" aria-labelledby="heading-project">
+      <article class="left">
+        <h2 id="heading-project" class="heading">Overview</h2>
+        <p class="para">
+          A technical illustration and full-page advertisement for a high-performance gaming headset, created entirely in Adobe Illustrator. The project involved building a detailed, 3D-like rendering of the product using gradient meshes, texture mapping, and realistic lighting effects. The final piece blends precision illustration with bold advertising design, showcasing both the product's quality and its immersive gaming appeal.
+        </p>
+
+        <h2 class="heading">Inspiration</h2>
+        <p class="para">
+          As a gamer, I wanted to create something I could connect with on a personal level so I chose gaming headphones as my subject. My goal was to capture not just the physical form, but the excitement, energy, and immersive experience they bring to gameplay. I paired the sleek, matte-black design with fiery visual elements to embody the power, precision, and adrenaline rush of competitive gaming, all tied together with the “Unleash Your Dragon” concept.
+        </p>
+
+        <h2 class="heading">Final Outcome</h2>
+        <p class="para">
+          The result is a sophisticated, multi-panel menu that mirrors the layered elegance of Indian royal dining. Paired with a rich colour palette, ornate accents, and refined typography, the design enhances both the tactile and visual experience, reinforcing the brand’s cultural narrative.
+        </p>
+      </article>
+
+      <aside class="right" aria-label="Logo creation">
+        <figure class="logo-figure">
+          <!-- 1) Row of three tool images -->
+          <div class="logo-row" role="group" aria-label="Tools used">
+            <img src="img/illustrator.svg" alt="Adobe Illustrator" class="logo thumb" loading="lazy" decoding="async">
+          </div>
+
+          <!-- 2) Caption under the three images -->
+          <figcaption class="caption caption--tools">TOOLS</figcaption>
+
+          <!-- 3) Wide logo image below -->
+          <img src="img/dragon.png" alt="Final Logo Wide" class="logo wide" loading="lazy" decoding="async">
+
+          <!-- 4) Bottom caption -->
+          <figcaption class="caption">LOGO CREATION</figcaption>
+        </figure>
+      </aside>
+    </section>
+
+    <!-- Project Visuals -->
+    <section class="project-visuals" id="visuals" aria-label="Project Visuals">
+      <figure class="mockup-row">
+        <img src="img/1.png" alt="Project mockup portrait 1" class="project-mockup portrait-mockup" loading="lazy" decoding="async" />
+        <img src="img/2.png" alt="Project mockup portrait 2" class="project-mockup portrait-mockup" loading="lazy" decoding="async" />
+      </figure>
+
+      <!-- Replace placeholders with your real horizontals when ready -->
+      <img src="img/headphoneposter.png" alt="Project mockup horizontal 1" class="project-mockup horizontal-mockup" loading="lazy" decoding="async" />
+      <img src="img/mockup2.jpg" alt="Project mockup horizontal 3" class="project-mockup horizontal-mockup" loading="lazy" decoding="async" />
+      <img src="img/mockup1.jpg" alt="Project mockup horizontal 3" class="project-mockup horizontal-mockup" loading="lazy" decoding="async" />
+
+    </section>
+  </main>
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"></script>
+
+  <!-- App JS (unchanged from your version) -->
+  <script src="project3_main.js"></script>
+</body>
+</html>
