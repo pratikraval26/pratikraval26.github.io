@@ -1,5 +1,5 @@
-// project3_main.js
-gsap.registerPlugin(ScrollTrigger, ScrollToPlugin);
+//  - GSAP SCROLLTRIGGER IMAGE FADE IN ANIMATION https://gsap.com/docs/v3/Plugins/ScrollTrigger/ For scrolltrigger Animation
+// -GSAP Staggers Animation https://gsap.com/resources/getting-started/Staggers/ gsap.registerPlugin(ScrollTrigger, ScrollToPlugin);
 
 /*  Preferences  */
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;

@@ -1,3 +1,6 @@
+//  - GSAP SCROLLTRIGGER IMAGE FADE IN ANIMATION https://gsap.com/docs/v3/Plugins/ScrollTrigger/ For scrolltrigger Animation
+// -GSAP Staggers Animation https://gsap.com/resources/getting-started/Staggers/ 
+
 gsap.registerPlugin(ScrollTrigger, ScrollToPlugin);
 
 /*  Preferences  */
